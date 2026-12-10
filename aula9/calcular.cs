@@ -33,6 +33,3 @@ switch (op)
         Console.WriteLine("Operacao invalida");
         break;
 }
-```[cite: 1]
-
-Se precisares de ajuda com alguma alteração ou explicação sobre como funciona, diz!
