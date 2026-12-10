@@ -1,38 +1,8 @@
-double a, b;
-string op;
-
-Console.Write("Primeiro numero: ");
-a = double.Parse(Console.ReadLine());
-Console.Write("Operacao (+ - * /): ");
-op = Console.ReadLine();
-Console.Write("Segundo numero: ");
-b = double.Parse(Console.ReadLine());
-
-switch (op)
+int n;
+Console.Write("Tabuada de qual numero? ");
+n = int.Parse(Console.ReadLine());
+ 
+for (int i = 1; i <= 10; i++)
 {
-    case "+":
-        Console.WriteLine($"Resultado: {a + b}");
-        break;
-    case "-":
-        Console.WriteLine($"Resultado: {a - b}");
-        break;
-    case "*":
-        Console.WriteLine($"Resultado: {a * b}");
-        break;
-    case "/":
-        if (b == 0)
-        {
-            Console.WriteLine("Nao existe divisao por zero");
-        }
-        else
-        {
-            Console.WriteLine($"Resultado: {a / b}");
-        }
-        break;
-    default:
-        Console.WriteLine("Operacao invalida");
-        break;
+    Console.WriteLine($"{n} x {i} = {n * i}");
 }
-```[cite: 1]
-
-Se precisares de ajuda com alguma alteração ou explicação sobre como funciona, diz!
